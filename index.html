@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/qrdude.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/qrdude.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/qrdude.png" />
+    <link rel="mask-icon" href="/qrdude.png" color="#1e40af" />
+    <meta name="msapplication-TileImage" content="/qrdude.png" />
+    <meta name="msapplication-TileColor" content="#1e40af" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>QR Code Generator - Create Custom QR Codes Online | QuickResponse.codes</title>
+    <script type="module">
+      if (import.meta.hot?.on) {
+        import.meta.hot.on('vite:error', (error) => {
+          if (error.err) {
+            console.error([error.err.message, error.err.frame].filter(Boolean).join('\n'));
+          }
+        });
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
