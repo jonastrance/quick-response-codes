@@ -1,0 +1,13 @@
+{
+  "name": "QuickResponse.codes",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "BROWSER=none npm run dev -- --host"
+    }
+  ],
+  "ports": [
+    3000
+  ]
+}
